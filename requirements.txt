@@ -1,0 +1,8 @@
+numpy
+opencv-python
+mediapipe
+tensorflow
+matplotlib
+seaborn
+scikit-learn
+playsound==1.2.2
